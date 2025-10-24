@@ -171,7 +171,9 @@ If the LLM generates invalid SQL:
 
 ## License
 
-This project does not currently include a license file. Add a `LICENSE` file if you plan to distribute or share the code publicly.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+You are free to use, modify, and distribute this code for personal or commercial purposes with attribution.
 
 ## Contact
 
